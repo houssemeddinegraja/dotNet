@@ -113,4 +113,3 @@ La réponse contient donc le nouvel objet **et** un en-tête `Location` pointant
 - **Request DTO** (ce que le client envoie, sans `Id` ni `Comments`) **≠ Response DTO** (ce que l'API renvoie).
 - Un mapper est nécessaire pour passer du DTO au modèle avant `Add`.
 - `CreatedAtAction` renvoie **201** + l'objet créé + l'URL pour le relire.
-- Prochaines vidéos : **update** et **delete**.
